@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TO DO LIST</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="status-container">
+
+            <div class="detalhes">
+                <h1>TO DO LIST</h1>
+                <p>keep swimming</p>
+
+                <div id="Barra-Progresso">
+                    <div id="Progresso"></div>
+                </div>
+            </div>
+
+            <div class="numeros-status">
+                <p id="numeros">2 / 3</p>
+            </div>
+
+        </div>
+
+        <form>
+            <input type="text" id="questInput" placeholder="What's your Quest?">
+            <button id="newQuest" type="submit">+</button>
+        </form>
+
+        <ul class="Quest-List" id="questList"></ul>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,294 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+
+    --background: #f8f6ff;
+
+    --secondary-background: #dff7f2;
+
+    --texto: #5b5675;
+
+    --progress-barra:#a0c4ff;
+
+    --barra:#ffc8dd;
+
+    --verde:#caffbf;
+
+    --azul:#bde0fe;
+
+    --rosa:#ffafcc;
+}
+
+body{
+
+    background-color: var(--background);
+
+    color: var(--texto);
+
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container{
+
+    width: 100%;
+
+    max-width: 600px;
+
+    margin: 120px auto;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 30px;
+}
+
+.status-container{
+
+    width: 100%;
+
+    padding: 25px;
+
+    border-radius: 20px;
+
+    border: 3px solid var(--barra);
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 20px;
+
+    background-color: white;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.details{
+
+    width: 100%;
+}
+
+.details h1{
+
+    margin-bottom: 5px;
+}
+
+#Barra-Progresso{
+
+    width: 100%;
+
+    height: 12px;
+
+    background-color: var(--secondary-background);
+
+    border-radius: 20px;
+
+    margin-top: 20px;
+
+    overflow: hidden;
+}
+
+#Progresso{
+
+    width: 0%;
+
+    height: 100%;
+
+    background-color: var(--progress-barra);
+
+    border-radius: 20px;
+
+    transition: 0.3s;
+}
+
+.numeros-status{
+
+    min-width: 100px;
+
+    height: 100px;
+
+    background-color: var(--azul);
+
+    border-radius: 50%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+}
+
+#numeros{
+
+    font-size: 28px;
+
+    font-weight: bold;
+}
+
+form{
+
+    width: 100%;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+}
+
+input{
+
+    flex: 1;
+
+    height: 55px;
+
+    padding: 15px;
+
+    background-color: white;
+
+    border: 2px solid var(--azul);
+
+    border-radius: 15px;
+
+    outline: none;
+
+    color: var(--texto);
+
+    font-size: 16px;
+}
+
+button{
+
+    width: 55px;
+
+    height: 55px;
+
+    border-radius: 15px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background-color: var(--barra);
+
+    color: white;
+
+    font-size: 30px;
+
+    font-weight: bold;
+
+    border: none;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+button:hover{
+
+    transform: scale(1.05);
+}
+
+.Quest-List{
+
+    width: 100%;
+
+    list-style: none;
+}
+
+.quest-item{
+
+    width: 100%;
+
+    background-color: white;
+
+    border: 2px solid var(--verde);
+
+    border-radius: 15px;
+
+    padding: 15px;
+
+    margin-bottom: 15px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+}
+
+.quest{
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+}
+
+.quest p{
+
+    font-size: 18px;
+}
+
+.completed p{
+
+    text-decoration: line-through;
+
+    opacity: 0.5;
+}
+
+.icons{
+
+    display: flex;
+
+    gap: 10px;
+}
+
+.edit-btn{
+
+    width: 40px;
+
+    height: 40px;
+
+    border-radius: 10px;
+
+    border: none;
+
+    background-color: var(--azul);
+
+    cursor: pointer;
+}
+
+.delete-btn{
+
+    width: 40px;
+
+    height: 40px;
+
+    border-radius: 10px;
+
+    border: none;
+
+    background-color: var(--rosa);
+
+    cursor: pointer;
+}
+
+.checkbox{
+
+    width: 18px;
+
+    height: 18px;
+
+    cursor: pointer;
+}
